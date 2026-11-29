@@ -35,8 +35,8 @@
      "Tiger"
     ],
     [
-     "Rocket",
-     "Aeroplane"
+     "Aeroplane",
+     "Helicopter"
     ],
     [
      "Rain",
@@ -55,8 +55,8 @@
      "Train"
     ],
     [
-     "Mirror",
-     "Window"
+     "Window",
+     "Door"
     ],
     [
      "Chair",
@@ -92,15 +92,15 @@
     ],
     [
      "Beach",
-     "Desert"
+     "Island"
     ],
     [
      "Hat",
-     "Helmet"
+     "Cap"
     ],
     [
-     "Candle",
-     "Torch"
+     "Torch",
+     "Lantern"
     ],
     [
      "Book",
@@ -116,7 +116,7 @@
     ],
     [
      "Crow",
-     "Pigeon"
+     "Raven"
     ],
     [
      "Dolphin",
@@ -143,12 +143,12 @@
      "Soldier"
     ],
     [
-     "Key",
-     "Lock"
+     "Chain",
+     "Rope"
     ],
     [
-     "Scissors",
-     "Knife"
+     "Knife",
+     "Sword"
     ],
     [
      "Bed",
@@ -208,7 +208,7 @@
     ],
     [
      "Map",
-     "Compass"
+     "Globe"
     ],
     [
      "Balloon",
@@ -263,8 +263,8 @@
      "Princess"
     ],
     [
-     "Ladder",
-     "Stairs"
+     "Bucket",
+     "Mug"
     ],
     [
      "Monkey",
@@ -281,6 +281,86 @@
     [
      "Elephant",
      "Rhino"
+    ],
+    [
+     "Samosa",
+     "Kachori"
+    ],
+    [
+     "Burger",
+     "Sandwich"
+    ],
+    [
+     "Noodles",
+     "Pasta"
+    ],
+    [
+     "Onion",
+     "Garlic"
+    ],
+    [
+     "Cricket",
+     "Hockey"
+    ],
+    [
+     "Auto",
+     "Taxi"
+    ],
+    [
+     "Scooter",
+     "Motorbike"
+    ],
+    [
+     "Table",
+     "Desk"
+    ],
+    [
+     "Cup",
+     "Glass"
+    ],
+    [
+     "Plate",
+     "Bowl"
+    ],
+    [
+     "Fan",
+     "AC"
+    ],
+    [
+     "Bee",
+     "Wasp"
+    ],
+    [
+     "Frog",
+     "Toad"
+    ],
+    [
+     "Goat",
+     "Sheep"
+    ],
+    [
+     "Cow",
+     "Buffalo"
+    ],
+    [
+     "Phone",
+     "Tablet"
+    ],
+    [
+     "Wallet",
+     "Purse"
+    ],
+    [
+     "Socks",
+     "Gloves"
+    ],
+    [
+     "Chocolate",
+     "Toffee"
+    ],
+    [
+     "Ice cream",
+     "Kulfi"
     ]
    ]
   },
@@ -324,7 +404,7 @@
     ],
     [
      "Jalebi",
-     "Laddoo"
+     "Imarti"
     ],
     [
      "Halwa",
@@ -364,7 +444,7 @@
     ],
     [
      "Dhaba",
-     "Café"
+     "Mess"
     ],
     [
      "Nimbu pani",
@@ -376,7 +456,7 @@
     ],
     [
      "Parle-G",
-     "Oreo"
+     "Marie"
     ],
     [
      "Paan",
@@ -428,11 +508,11 @@
     ],
     [
      "Matka",
-     "Water filter"
+     "Surahi"
     ],
     [
      "Charpai",
-     "Hammock"
+     "Palang"
     ],
     [
      "Kurta",
@@ -443,24 +523,8 @@
      "Lehenga"
     ],
     [
-     "Rangoli",
-     "Mehendi"
-    ],
-    [
-     "Sangeet",
-     "Haldi"
-    ],
-    [
      "Dhol",
      "DJ"
-    ],
-    [
-     "Rakhi",
-     "Friendship band"
-    ],
-    [
-     "Garba",
-     "Bhangra"
     ],
     [
      "Ludo",
@@ -521,6 +585,106 @@
     [
      "Phupha",
      "Jijaji"
+    ],
+    [
+     "Chai",
+     "Coffee"
+    ],
+    [
+     "Maggi",
+     "Pasta"
+    ],
+    [
+     "Dal",
+     "Sambar"
+    ],
+    [
+     "Dahi",
+     "Raita"
+    ],
+    [
+     "Paratha",
+     "Thepla"
+    ],
+    [
+     "Barfi",
+     "Peda"
+    ],
+    [
+     "Momos",
+     "Spring roll"
+    ],
+    [
+     "Omelette",
+     "Egg bhurji"
+    ],
+    [
+     "Nani",
+     "Dadi"
+    ],
+    [
+     "Nana",
+     "Dada"
+    ],
+    [
+     "Bua",
+     "Mausi"
+    ],
+    [
+     "Bhaiya",
+     "Didi"
+    ],
+    [
+     "Saas",
+     "Sasur"
+    ],
+    [
+     "Devar",
+     "Nanad"
+    ],
+    [
+     "Jhadu",
+     "Pochha"
+    ],
+    [
+     "Dettol",
+     "Savlon"
+    ],
+    [
+     "Surf",
+     "Rin"
+    ],
+    [
+     "Colgate",
+     "Pepsodent"
+    ],
+    [
+     "Parachute",
+     "Dabur Amla"
+    ],
+    [
+     "Vicks",
+     "Zandu Balm"
+    ],
+    [
+     "Local train",
+     "Metro"
+    ],
+    [
+     "Flyover",
+     "Underpass"
+    ],
+    [
+     "Traffic signal",
+     "Zebra crossing"
+    ],
+    [
+     "Chhota Bheem",
+     "Motu Patlu"
+    ],
+    [
+     "Table fan",
+     "Ceiling fan"
     ]
    ]
   },
@@ -531,8 +695,8 @@
    "blurb": "Filmy and sporty",
    "pairs": [
     [
-     "Six",
-     "Four"
+     "Cover drive",
+     "Pull shot"
     ],
     [
      "Bouncer",
@@ -551,7 +715,7 @@
      "Fast bowler"
     ],
     [
-     "Test match",
+     "ODI",
      "T20"
     ],
     [
@@ -559,8 +723,8 @@
      "World Cup"
     ],
     [
-     "Super over",
-     "Free hit"
+     "Powerplay",
+     "Death overs"
     ],
     [
      "Gully cricket",
@@ -572,7 +736,7 @@
     ],
     [
      "Sachin",
-     "Dhoni"
+     "Dravid"
     ],
     [
      "CSK",
@@ -584,27 +748,27 @@
     ],
     [
      "Trailer",
-     "Poster"
+     "Teaser"
     ],
     [
      "Sequel",
      "Remake"
     ],
     [
-     "Interval",
-     "Climax"
+     "Climax",
+     "Plot twist"
     ],
     [
      "Biopic",
      "Documentary"
     ],
     [
-     "Cameo",
-     "Debut"
+     "Debut",
+     "Comeback"
     ],
     [
-     "Box office",
-     "OTT release"
+     "Netflix",
+     "Prime Video"
     ],
     [
      "Director",
@@ -692,7 +856,7 @@
     ],
     [
      "Arijit Singh",
-     "Diljit Dosanjh"
+     "Atif Aslam"
     ],
     [
      "Alia Bhatt",
@@ -719,16 +883,88 @@
      "Splitsvilla"
     ],
     [
-     "DRS",
-     "Third umpire"
+     "Umpire",
+     "Match referee"
     ],
     [
      "Rockstar",
      "Aashiqui 2"
     ],
     [
-     "Commentator",
-     "Cheerleader"
+     "Captain",
+     "Coach"
+    ],
+    [
+     "Googly",
+     "Doosra"
+    ],
+    [
+     "Slip",
+     "Gully"
+    ],
+    [
+     "LBW",
+     "Caught behind"
+    ],
+    [
+     "Jadeja",
+     "Ashwin"
+    ],
+    [
+     "Gill",
+     "Jaiswal"
+    ],
+    [
+     "Gavaskar",
+     "Kapil Dev"
+    ],
+    [
+     "Mumbai Indians",
+     "KKR"
+    ],
+    [
+     "Wankhede",
+     "Eden Gardens"
+    ],
+    [
+     "Playback singer",
+     "Music director"
+    ],
+    [
+     "Flashback",
+     "Montage"
+    ],
+    [
+     "Hrithik",
+     "Tiger Shroff"
+    ],
+    [
+     "Nawazuddin",
+     "Pankaj Tripathi"
+    ],
+    [
+     "Kajol",
+     "Rani"
+    ],
+    [
+     "Madhuri",
+     "Sridevi"
+    ],
+    [
+     "Bajirao Mastani",
+     "Padmaavat"
+    ],
+    [
+     "Drishyam",
+     "Andhadhun"
+    ],
+    [
+     "Kabir Singh",
+     "Animal"
+    ],
+    [
+     "Jab We Met",
+     "Love Aaj Kal"
     ]
    ]
   },
@@ -804,7 +1040,7 @@
     ],
     [
      "Selfie",
-     "Photo dump"
+     "Mirror pic"
     ],
     [
      "Hashtag",
@@ -833,10 +1069,6 @@
     [
      "Wi-Fi",
      "Hotspot"
-    ],
-    [
-     "Password",
-     "OTP"
     ],
     [
      "AirPods",
@@ -879,10 +1111,6 @@
      "Twitter"
     ],
     [
-     "Dark mode",
-     "Silent mode"
-    ],
-    [
      "Blue tick",
      "Last seen"
     ],
@@ -907,14 +1135,6 @@
      "Finsta"
     ],
     [
-     "Main character",
-     "NPC"
-    ],
-    [
-     "Rizz",
-     "Aura"
-    ],
-    [
      "Ring light",
      "Tripod"
     ],
@@ -923,8 +1143,104 @@
      "Screen recording"
     ],
     [
-     "Low battery",
-     "No network"
+     "Airplane mode",
+     "Do Not Disturb"
+    ],
+    [
+     "Face unlock",
+     "Fingerprint"
+    ],
+    [
+     "Soft launch",
+     "Hard launch"
+    ],
+    [
+     "Discord",
+     "Slack"
+    ],
+    [
+     "Group chat",
+     "Broadcast"
+    ],
+    [
+     "Paytm",
+     "PhonePe"
+    ],
+    [
+     "GPay",
+     "BHIM"
+    ],
+    [
+     "CRED",
+     "Slice"
+    ],
+    [
+     "Dream11",
+     "MPL"
+    ],
+    [
+     "Chrome",
+     "Safari"
+    ],
+    [
+     "Gmail",
+     "Outlook"
+    ],
+    [
+     "Notion",
+     "Obsidian"
+    ],
+    [
+     "Excel",
+     "Google Sheets"
+    ],
+    [
+     "Minecraft",
+     "Roblox"
+    ],
+    [
+     "Valorant",
+     "CS:GO"
+    ],
+    [
+     "Twitch",
+     "Kick"
+    ],
+    [
+     "Threads",
+     "Bluesky"
+    ],
+    [
+     "Pinterest",
+     "Tumblr"
+    ],
+    [
+     "Google Maps",
+     "Apple Maps"
+    ],
+    [
+     "Face filter",
+     "AR lens"
+    ],
+    [
+     "Unfollow",
+     "Mute"
+    ],
+    [
+     "DM",
+     "Comment"
+    ],
+    [
+     "5G",
+     "4G"
+    ],
+    [
+     "Hotstar",
+     "SonyLIV"
+    ],
+    [
+     "Incognito",
+     "VPN"
     ]
    ]
   },
@@ -1015,8 +1331,8 @@
      "Tofu"
     ],
     [
-     "Salt",
-     "Sugar"
+     "Sugar",
+     "Jaggery"
     ],
     [
      "Pepper",
@@ -1024,7 +1340,7 @@
     ],
     [
      "Chicken",
-     "Fish"
+     "Mutton"
     ],
     [
      "Pancake",
@@ -1044,15 +1360,15 @@
     ],
     [
      "Coke",
-     "Sprite"
+     "Pepsi"
     ],
     [
      "Iced tea",
      "Lemonade"
     ],
     [
-     "Soup",
-     "Dal"
+     "Dal",
+     "Sambar"
     ],
     [
      "Salad",
@@ -1129,6 +1445,90 @@
     [
      "Sandwich",
      "Hot dog"
+    ],
+    [
+     "Samosa",
+     "Kachori"
+    ],
+    [
+     "Dosa",
+     "Uttapam"
+    ],
+    [
+     "Biryani",
+     "Pulao"
+    ],
+    [
+     "Rajma",
+     "Chole"
+    ],
+    [
+     "Naan",
+     "Kulcha"
+    ],
+    [
+     "Roti",
+     "Paratha"
+    ],
+    [
+     "Rasgulla",
+     "Rasmalai"
+    ],
+    [
+     "Barfi",
+     "Peda"
+    ],
+    [
+     "Vada pav",
+     "Pav bhaji"
+    ],
+    [
+     "Pani puri",
+     "Bhel puri"
+    ],
+    [
+     "Spaghetti",
+     "Macaroni"
+    ],
+    [
+     "Burrito",
+     "Taco"
+    ],
+    [
+     "Apple",
+     "Pear"
+    ],
+    [
+     "Peach",
+     "Plum"
+    ],
+    [
+     "Lassi",
+     "Chaas"
+    ],
+    [
+     "Milkshake",
+     "Smoothie"
+    ],
+    [
+     "Ice cream",
+     "Kulfi"
+    ],
+    [
+     "Butter",
+     "Cheese"
+    ],
+    [
+     "7Up",
+     "Sprite"
+    ],
+    [
+     "Dhokla",
+     "Khandvi"
+    ],
+    [
+     "Potato",
+     "Sweet potato"
     ]
    ]
   },
@@ -1164,7 +1564,7 @@
     ],
     [
      "Backlog",
-     "Attendance shortage"
+     "Supply"
     ],
     [
      "Library",
@@ -1200,7 +1600,7 @@
     ],
     [
      "Resume",
-     "Cover letter"
+     "CV"
     ],
     [
      "Interview",
@@ -1220,7 +1620,7 @@
     ],
     [
      "HR",
-     "IT support"
+     "Admin"
     ],
     [
      "Meeting",
@@ -1236,18 +1636,18 @@
     ],
     [
      "Excel",
-     "PowerPoint"
+     "Google Sheets"
     ],
     [
      "Slack",
      "Teams"
     ],
     [
-     "Reply all",
-     "Forward"
+     "CC",
+     "BCC"
     ],
     [
-     "WFH",
+     "Casual leave",
      "Sick leave"
     ],
     [
@@ -1263,8 +1663,8 @@
      "MNC"
     ],
     [
-     "ASAP",
-     "EOD"
+     "Follow-up",
+     "Reminder"
     ],
     [
      "Offsite",
@@ -1288,7 +1688,7 @@
     ],
     [
      "CAT",
-     "UPSC"
+     "GMAT"
     ],
     [
      "Hackathon",
@@ -1304,7 +1704,7 @@
     ],
     [
      "Layoff",
-     "Resignation"
+     "Firing"
     ],
     [
      "Onboarding",
@@ -1312,15 +1712,15 @@
     ],
     [
      "Warden",
-     "Security guard"
+     "Caretaker"
     ],
     [
-     "Medical certificate",
-     "Leave application"
+     "Half day",
+     "Short leave"
     ],
     [
-     "Post-it",
-     "Whiteboard"
+     "Whiteboard",
+     "Blackboard"
     ],
     [
      "Weekend",
@@ -1329,6 +1729,74 @@
     [
      "Hike",
      "Promotion"
+    ],
+    [
+     "Semester",
+     "Trimester"
+    ],
+    [
+     "Elective",
+     "Minor"
+    ],
+    [
+     "Topper",
+     "Rank holder"
+    ],
+    [
+     "Scholarship",
+     "Freeship"
+    ],
+    [
+     "Seminar",
+     "Workshop"
+    ],
+    [
+     "Lecturer",
+     "Professor"
+    ],
+    [
+     "Syllabus",
+     "Curriculum"
+    ],
+    [
+     "Midterm",
+     "Endsem"
+    ],
+    [
+     "CTC",
+     "In-hand"
+    ],
+    [
+     "Referral",
+     "Recommendation"
+    ],
+    [
+     "Freelancer",
+     "Consultant"
+    ],
+    [
+     "Agenda",
+     "Minutes"
+    ],
+    [
+     "PF",
+     "Gratuity"
+    ],
+    [
+     "Milestone",
+     "Deliverable"
+    ],
+    [
+     "Invoice",
+     "Receipt"
+    ],
+    [
+     "Tea break",
+     "Smoke break"
+    ],
+    [
+     "Team lead",
+     "Supervisor"
     ]
    ]
   },
@@ -1339,8 +1807,8 @@
    "blurb": "Bags packed",
    "pairs": [
     [
-     "Airport",
-     "Railway station"
+     "Railway station",
+     "Bus stand"
     ],
     [
      "Goa",
@@ -1372,7 +1840,7 @@
     ],
     [
      "Bali",
-     "Thailand"
+     "Phuket"
     ],
     [
      "London",
@@ -1416,7 +1884,7 @@
     ],
     [
      "Window seat",
-     "Middle seat"
+     "Aisle seat"
     ],
     [
      "Tatkal",
@@ -1444,7 +1912,7 @@
     ],
     [
      "Eiffel Tower",
-     "Burj Khalifa"
+     "Big Ben"
     ],
     [
      "Duty free",
@@ -1467,8 +1935,8 @@
      "Cabin crew"
     ],
     [
-     "Lost luggage",
-     "Missed flight"
+     "Missed flight",
+     "Flight delay"
     ],
     [
      "Waterfall",
@@ -1508,7 +1976,99 @@
     ],
     [
      "Self-drive car",
-     "Tempo traveller"
+     "Rented scooter"
+    ],
+    [
+     "Lost luggage",
+     "Lost passport"
+    ],
+    [
+     "Jaisalmer",
+     "Jodhpur"
+    ],
+    [
+     "Shillong",
+     "Gangtok"
+    ],
+    [
+     "Kasol",
+     "Tosh"
+    ],
+    [
+     "Lonavala",
+     "Khandala"
+    ],
+    [
+     "Mahabaleshwar",
+     "Panchgani"
+    ],
+    [
+     "Switzerland",
+     "Austria"
+    ],
+    [
+     "Mauritius",
+     "Seychelles"
+    ],
+    [
+     "Krabi",
+     "Phi Phi"
+    ],
+    [
+     "Amsterdam",
+     "Prague"
+    ],
+    [
+     "Santorini",
+     "Mykonos"
+    ],
+    [
+     "Sydney",
+     "Melbourne"
+    ],
+    [
+     "Nepal",
+     "Bhutan"
+    ],
+    [
+     "Taxi",
+     "Auto"
+    ],
+    [
+     "Uber",
+     "Ola"
+    ],
+    [
+     "Boarding gate",
+     "Platform"
+    ],
+    [
+     "Carry-on",
+     "Checked bag"
+    ],
+    [
+     "SIM card",
+     "eSIM"
+    ],
+    [
+     "Power bank",
+     "Charger"
+    ],
+    [
+     "Sunscreen",
+     "Sunglasses"
+    ],
+    [
+     "Tent",
+     "Sleeping bag"
+    ],
+    [
+     "Skiing",
+     "Snowboarding"
+    ],
+    [
+     "Parasailing",
+     "Jet ski"
     ]
    ]
   },
@@ -1532,7 +2092,7 @@
     ],
     [
      "Remix",
-     "Unplugged"
+     "Mashup"
     ],
     [
      "Beer",
@@ -1548,18 +2108,18 @@
     ],
     [
      "Hangover",
-     "Jet lag"
+     "Blackout"
     ],
     [
      "Uno",
      "Monopoly"
     ],
     [
-     "Jenga",
-     "Pictionary"
+     "Pictionary",
+     "Charades"
     ],
     [
-     "Housewarming",
+     "Bridal shower",
      "Baby shower"
     ],
     [
@@ -1643,8 +2203,8 @@
      "Never Have I Ever"
     ],
     [
-     "Stag entry",
-     "Couple entry"
+     "VIP booth",
+     "Dance floor"
     ],
     [
      "Ladies night",
@@ -1667,8 +2227,76 @@
      "Mojito"
     ],
     [
-     "Plus one",
-     "Wingman"
+     "Open bar",
+     "Cash bar"
+    ],
+    [
+     "Whiskey",
+     "Rum"
+    ],
+    [
+     "Birthday",
+     "Anniversary"
+    ],
+    [
+     "Confetti",
+     "Streamers"
+    ],
+    [
+     "Balloon",
+     "Banner"
+    ],
+    [
+     "DJ",
+     "Band"
+    ],
+    [
+     "Techno",
+     "Dubstep"
+    ],
+    [
+     "Tinder",
+     "Bumble"
+    ],
+    [
+     "Pizza",
+     "Burger"
+    ],
+    [
+     "Nachos",
+     "Fries"
+    ],
+    [
+     "Cheers",
+     "Toast"
+    ],
+    [
+     "Beer pong",
+     "Flip cup"
+    ],
+    [
+     "Hookah",
+     "Vape"
+    ],
+    [
+     "Prom",
+     "Farewell"
+    ],
+    [
+     "Musical chairs",
+     "Limbo"
+    ],
+    [
+     "Rave",
+     "Festival"
+    ],
+    [
+     "Selfie",
+     "Boomerang"
+    ],
+    [
+     "Samosa",
+     "Spring roll"
     ]
    ]
   }

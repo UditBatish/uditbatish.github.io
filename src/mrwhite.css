@@ -524,6 +524,28 @@ button:disabled { cursor: default; }
 .slots.wrong { animation: shake 0.45s; }
 @keyframes shake { 20% { transform: translateX(-10px); } 40% { transform: translateX(9px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
 
+/* Mr. White types freely when the length hint is off */
+.freeg { position: relative; display: block; width: 100%; margin-top: 26px; }
+.freeg-in {
+  width: 100%; height: 76px; text-align: center;
+  background: #fff; border: var(--line); border-radius: 16px; box-shadow: var(--sh);
+  font: 800 30px/1 var(--ui); color: var(--ink); text-transform: uppercase; letter-spacing: 0.04em;
+  caret-color: var(--pop); transition: background-color 0.2s;
+}
+.freeg-in::placeholder { color: var(--ink-2); opacity: 0.5; text-transform: none; letter-spacing: 0; font-weight: 500; }
+.freeg.right .freeg-in { background: var(--mint); }
+.freeg.wrong { animation: shake 0.45s; }
+.freeg.wrong .freeg-in { background: #ffb3a6; }
+
+/* Setup option toggle (e.g. show Mr. White the word length) */
+.opt { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; margin-top: 12px; padding: 14px 16px; background: #fff; border: var(--line); border-radius: 16px; box-shadow: 3px 3px 0 var(--ink); text-align: left; }
+.opt-l { font: 800 15px var(--ui); color: var(--ink); }
+.opt:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.sw-tog { flex: none; width: 52px; height: 30px; border-radius: 999px; border: 2.5px solid var(--ink); background: var(--backing); position: relative; transition: background-color 0.18s; }
+.sw-tog i { position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); transition: transform 0.18s; }
+.sw-tog.on { background: var(--mint); }
+.sw-tog.on i { transform: translateX(22px); }
+
 /* ---------- table view toggle + grid view (big groups) ---------- */
 .vt { display: flex; align-self: center; gap: 2px; padding: 3px; margin: 2px 0 6px; background: #fff; border: var(--line); border-radius: 12px; box-shadow: 2px 2px 0 var(--ink); }
 .vt button { width: 46px; height: 34px; display: grid; place-items: center; border-radius: 8px; font-size: 18px; color: var(--ink-2); }

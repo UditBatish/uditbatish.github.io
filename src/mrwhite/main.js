@@ -31,15 +31,13 @@ const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = rand
 const blankPlayers = (n) => Array.from({ length: n }, (_, i) => ({ id: uid(), name: '', color: COLORS[i % COLORS.length] }));
 
 function fresh() {
-  return { v: 1, screen: 'home', players: blankPlayers(5), counts: null, pack: 'mix', sound: true, scores: {}, streak: {}, last: {}, rounds: 0, used: [], game: null, back: null, check: null, resume: null };
-}
-function load() {
-  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 1 && Array.isArray(s.players)) return { ...fresh(), ...s }; } catch { /* ignore */ }
-  return null;
+  return { v: 1, screen: 'home', players: blankPlayers(5), counts: null, pack: 'mix', sound: true, whiteLen: true, scores: {}, streak: {}, last: {}, rounds: 0, used: [], game: null, back: null, check: null, resume: null };
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode */ } }
 
-let S = load() || fresh();
+// Every open starts a brand-new game: no resumed round, no old players, no old scores.
+let S = fresh();
+try { localStorage.removeItem(KEY); } catch { /* private mode */ }
 (function normalize() {
   if (!S.game && GAME_SCREENS.includes(S.screen)) S.screen = 'home';
   if (S.screen === 'check') { S.screen = S.check?.back || 'round'; S.check = null; }
@@ -261,6 +259,10 @@ function setup() {
   <div class="roles">${roleTile('c', n - u - w)}${roleTile('u', u, canStep('u', -1), canStep('u', 1))}${roleTile('w', w, canStep('w', -1), canStep('w', 1))}</div>
   <div class="sec"><span class="sec-h">${I.cards}Words</span></div>
   <button class="dd" data-act="pack"><span class="dd-l">${esc(packName())}</span>${I.chev}</button>
+  <button class="opt" data-act="whitelen" role="switch" aria-checked="${S.whiteLen ? 'true' : 'false'}">
+    <span class="opt-l">Show Mr. White the word length</span>
+    <span class="sw-tog ${S.whiteLen ? 'on' : ''}" aria-hidden="true"><i></i></span>
+  </button>
   <div class="foot sticky"><button class="btn" data-act="deal" data-deal ${dups.size ? 'disabled' : ''}>${dups.size ? 'Two players, same name' : `Deal the cards ${I.arrow}`}</button></div>`;
 }
 
@@ -382,34 +384,45 @@ function close(a, b) {
 }
 function guessScreen() {
   const g = S.game;
+  const showLen = S.whiteLen !== false;
   const n = norm(g.civ).length;
   const typed = ui.typed || '';
+  const field = showLen
+    ? `<p class="sub">Type the civilians’ word. ${n} letters.</p>
+    <label class="slots" data-act="g-focus" style="--sz:${slotSize(g.civ)}px">
+      <span class="slots-row" aria-hidden="true">${slotsHtml(g.civ, typed)}</span>
+      <input class="slots-in" maxlength="${n}" value="${esc(typed)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Your guess, ${n} letters">
+    </label>`
+    : `<p class="sub">Type the civilians’ word.</p>
+    <label class="freeg" data-act="g-focus">
+      <input class="freeg-in" maxlength="28" value="${esc(typed)}" placeholder="Your guess" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Your guess">
+    </label>`;
+  const ready = showLen ? typed.length === n : !!typed.trim();
   return `${header(ib('menu', I.menu, 'Menu'), roundChip(), soundBtn())}
   <div class="guess">
     <div class="guess-art">${blank('sweat')}</div>
     <h1 class="h1">One shot, ${esc(nameOf(g.last))}.</h1>
-    <p class="sub">Type the civilians’ word. ${n} letters.</p>
-    <label class="slots" data-act="g-focus" style="--sz:${slotSize(g.civ)}px">
-      <span class="slots-row" aria-hidden="true">${slotsHtml(g.civ, typed)}</span>
-      <input class="slots-in" maxlength="${n}" value="${esc(typed)}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Your guess, ${n} letters">
-    </label>
+    ${field}
   </div>
   <div class="foot">
-    <button class="btn" data-act="g-try" data-try ${typed.length === n ? '' : 'disabled'}>Lock it in ${I.arrow}</button>
+    <button class="btn" data-act="g-try" data-try ${ready ? '' : 'disabled'}>Lock it in ${I.arrow}</button>
     <button class="link" data-act="undo">${I.undo}Undo</button>
   </div>`;
 }
 function submitGuess() {
   const g = S.game;
-  const typed = ui.typed || '';
+  const showLen = S.whiteLen !== false;
+  const guess = norm(ui.typed || '');
   const target = norm(g.civ);
-  if (typed.length !== target.length || ui.busy) return;
+  if (ui.busy) return;
+  if (showLen ? guess.length !== target.length : !guess.length) return;
   ui.busy = true;
-  const box = app.querySelector('.slots');
-  app.querySelector('.slots-in')?.blur();
-  if (close(typed, target)) {
+  const box = app.querySelector('.slots') || app.querySelector('.freeg');
+  (app.querySelector('.slots-in') || app.querySelector('.freeg-in'))?.blur();
+  if (close(guess, target)) {
     box.classList.add('right');
-    box.querySelector('.slots-row').innerHTML = slotsHtml(g.civ, target);
+    const row = box.querySelector('.slots-row');
+    if (row) row.innerHTML = slotsHtml(g.civ, target);
     sfx.land();
     setTimeout(() => { ui.busy = false; ui.typed = ''; finish('mw', g.last); }, 1100);
   } else {
@@ -570,7 +583,7 @@ function after() {
   if (S.screen === 'round' && !g.spun) spin();
   if (S.screen === 'out' && !g.outShown) revealOut();
   if (S.screen === 'result' && !g.celebrated) { g.celebrated = true; save(); celebrate(); }
-  if (S.screen === 'guess') app.querySelector('.slots-in')?.focus({ preventScroll: true });
+  if (S.screen === 'guess') app.querySelector('.slots-in, .freeg-in')?.focus({ preventScroll: true });
 }
 
 function spin() {
@@ -801,6 +814,7 @@ const ACT = {
     sfx.tap(); render();
   },
   auto() { S.counts = null; sfx.tap(); render(); },
+  whitelen() { S.whiteLen = !S.whiteLen; sfx.tap(); render(); },
   deal() {
     if (dupSet().size) return;
     S.players.forEach((p) => { p.name = (p.name || '').trim(); });
@@ -878,6 +892,11 @@ document.addEventListener('input', (e) => {
     const b = app.querySelector('[data-try]'); if (b) b.disabled = v.length !== n;
     return;
   }
+  if (e.target.classList?.contains('freeg-in')) {
+    ui.typed = e.target.value;
+    const b = app.querySelector('[data-try]'); if (b) b.disabled = !e.target.value.trim();
+    return;
+  }
   const inp = e.target.closest('.prow input');
   if (!inp) return;
   const p = byId(inp.dataset.id);
@@ -887,7 +906,7 @@ document.addEventListener('input', (e) => {
   save(); refreshDups();
 });
 document.addEventListener('keydown', (e) => {
-  if (e.target.classList?.contains('slots-in') && e.key === 'Enter') { e.preventDefault(); submitGuess(); return; }
+  if ((e.target.classList?.contains('slots-in') || e.target.classList?.contains('freeg-in')) && e.key === 'Enter') { e.preventDefault(); submitGuess(); return; }
   const inp = e.target.closest?.('.prow input');
   if (inp && e.key === 'Enter') {
     e.preventDefault();
