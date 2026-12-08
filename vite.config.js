@@ -8,6 +8,7 @@ export default defineConfig({
       input: {
         home: resolve(__dirname, 'index.html'),
         notFound: resolve(__dirname, '404.html'),
+        articles: resolve(__dirname, 'articles/index.html'),
         books: resolve(__dirname, 'books/index.html'),
         running: resolve(__dirname, 'running/index.html'),
         photography: resolve(__dirname, 'photography/index.html'),

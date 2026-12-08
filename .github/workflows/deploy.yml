@@ -1,4 +1,5 @@
-# Builds the site and publishes dist/ to GitHub Pages on every push to main.
+# Builds the site and publishes dist/ to GitHub Pages on every push to main, and every
+# 3 hours so new Substack posts reach /articles/ on their own (the build fetches them).
 # One-time setup in the repo: Settings → Pages → Source: "GitHub Actions".
 name: Deploy
 
@@ -6,6 +7,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
 
 permissions:
   contents: read

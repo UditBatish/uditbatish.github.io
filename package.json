@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "articles": "node scripts/fetch_articles.mjs",
+    "prebuild": "node scripts/fetch_articles.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

@@ -1,0 +1,3 @@
+/* One stylesheet per page, in this order, so page rules override the shared ones. */
+@import '../style.css';
+@import '../articles.css';
